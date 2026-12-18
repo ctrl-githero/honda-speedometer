@@ -1,0 +1,69 @@
+{
+  "name": "honda-speedometer",
+  "author": "CaliperMan",
+  "version": "0.11.2",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Honda Speedometer",
+    "uuid": "a1b2c3d4-1234-4abc-9def-123456789abc",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [
+      "blink",
+      "delay",
+      "count",
+      "pattern",
+      "src",
+      "notify",
+      "themeInd",
+      "themeFrame",
+      "themeGauge",
+      "themeStripe",
+      "themeHonda",
+      "themeClock",
+      "speedSrc",
+      "logoText",
+      "hourFmt",
+      "btIcon"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "IMAGE_BACKGROUND",
+          "file": "images/background.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        }
+      ]
+    },
+    "capabilities": [
+      "health",
+      "configurable"
+    ],
+    "manifestVersion": 2,
+    "usesPermissions": [
+      {
+        "name": "Notifications",
+        "reason": "Blink the turn signals when a notification arrives, including during Quiet Time in plugin mode",
+        "required": false
+      },
+      {
+        "name": "Health",
+        "reason": "Show heart rate or daily steps on the speedometer",
+        "required": false
+      }
+    ]
+  }
+}
